@@ -38,7 +38,7 @@ export class Obviouslead implements INodeType {
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["operation"] + ": " + $parameter["resource"]}}',
-		description: 'Get your Obviouslead leads (prospect pages)',
+		description: 'Get your Obviouslead prospect pages and their status',
 		defaults: {
 			name: 'Obviouslead',
 		},
@@ -82,7 +82,7 @@ export class Obviouslead implements INodeType {
 						name: 'Get',
 						value: 'get',
 						action: 'Get a lead',
-						description: 'Get a lead by its ID',
+						description: 'Get one prospect page with its status, link and creation date',
 						routing: {
 							request: {
 								method: 'GET',
@@ -94,7 +94,7 @@ export class Obviouslead implements INodeType {
 						name: 'Get Many',
 						value: 'getAll',
 						action: 'Get many leads',
-						description: 'Get your most recent leads',
+						description: 'List your prospect pages, newest first, to check their status or send them to another app',
 						routing: {
 							request: {
 								method: 'GET',

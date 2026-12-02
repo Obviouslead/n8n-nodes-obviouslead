@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Clearer descriptions for the Get and Get Many operations.
+
 ## 0.1.2
 
 - Fixed Get Many with Return All: it now reads every page of leads (it returned no lead before).
